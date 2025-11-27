@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KU 메모 게시판</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header style="background-color: #A50034;">
+        <h1>KU 메모 게시판 🐯</h1>
+    </header>
+
+    <main>
+        <section class="new-post">
+            <div class="section-header">
+                <h2>새 글 작성</h2>
+                <div id="visit-counter-bubble" class="speech-bubble">
+                    <span id="visit-count">방문: 0</span>
+                </div>
+            </div>
+            <input type="text" id="post-title" placeholder="제목을 입력하세요">
+            <textarea id="post-content" placeholder="내용을 입력하세요"></textarea>
+            <button id="save-post">저장</button>
+        </section>
+
+        <section class="toolbar">
+            <span id="post-count">총 글 개수: 0개</span>
+            <input type="text" id="search-input" placeholder="제목으로 검색...">
+        </section>
+
+        <section class="post-list">
+            <h2>저장된 글</h2>
+            <div id="posts-container">
+                <!-- 메모들이 여기에 동적으로 추가됩니다 -->
+            </div>
+        </section>
+
+        <section class="post-detail">
+            <h2>글 상세보기</h2>
+            <div id="detail-view-container" style="display: none;">
+                <h3 id="detail-title"></h3>
+                <p id="detail-content"></p>
+                <small id="detail-date"></small>
+                <small id="detail-id" style="display: block;"></small>
+                <button id="close-detail">닫기</button>
+            </div>
+            <p id="no-post-selected">목록에서 글의 '보기' 버튼을 클릭하세요.</p>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

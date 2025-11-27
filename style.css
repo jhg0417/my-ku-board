@@ -1,0 +1,244 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #A50034; /* Crimson */
+    color: #ffffff;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.new-post h2, .post-list h2 {
+    color: #A50034; /* Crimson */
+    border-bottom: 2px solid #A50034;
+    padding-bottom: 10px;
+    margin-top: 0; /* h2의 기본 마진 제거 */
+    margin-bottom: 0; /* section-header에서 제어 */
+}
+
+/* 새 글 작성, 글 목록 제목 영역 스타일 (새로 추가) */
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* 말풍선 스타일 (새로 추가) */
+.speech-bubble {
+    position: relative;
+    background: #f0f0f0;
+    border-radius: .4em;
+    padding: 10px 15px;
+    color: #333;
+    font-weight: bold;
+}
+
+/* 말풍선 꼬리 (새로 추가) */
+.speech-bubble:after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 50%;
+    width: 0;
+    height: 0;
+    border: 10px solid transparent;
+    border-left-color: #f0f0f0;
+    border-right: 0;
+    margin-top: -10px;
+    margin-right: -10px;
+}
+
+input[type="text"],
+textarea {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+button {
+    background-color: #A50034; /* Crimson */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #7a0026; /* Darker Crimson */
+}
+
+.post-item {
+    background-color: #f9f9f9;
+    border: 1px solid #eee;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.post-item h3 {
+    margin-top: 0;
+    color: #A50034;
+}
+
+.post-item p {
+    margin-bottom: 0;
+    line-height: 1.5;
+}
+
+/* 툴바 섹션 스타일 (새로 추가) */
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#post-count {
+    color: #A50034; /* Crimson */
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+#search-input {
+    width: 250px;
+    padding: 8px 12px;
+    border: 2px solid #ddd;
+    border-radius: 20px; /* 둥근 모서리 */
+    font-size: 0.9em;
+    transition: all 0.3s ease;
+}
+
+#search-input::placeholder {
+    color: #aaa;
+}
+
+#search-input:focus {
+    outline: none;
+    border-color: #A50034; /* Crimson */
+    box-shadow: 0 0 5px rgba(165, 0, 52, 0.3);
+}
+
+
+/* 글 목록 아이템 스타일 */
+.post-item {
+    background-color: #f9f9f9;
+    border: 1px solid #eee;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease-in-out;
+}
+
+.post-item:hover {
+    transform: translateY(-3px); /* 살짝 떠오르는 효과 */
+}
+
+/* 목록에 있는 버튼들의 공통 스타일 */
+.post-item .view-post-btn, .post-item .edit-post-btn, .post-item .delete-post-btn {
+    margin-top: 10px;
+    margin-right: 5px;
+    padding: 5px 10px;
+    font-size: 0.9em;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.post-item .view-post-btn {
+    background-color: #6c757d; /* Gray color for 'View' button */
+}
+
+.post-item .view-post-btn:hover {
+    background-color: #5a6268;
+}
+
+.post-item .edit-post-btn {
+    background-color: #007bff; /* Blue color for 'Edit' button */
+}
+
+.post-item .edit-post-btn:hover {
+    background-color: #0056b3;
+}
+
+.post-item .delete-post-btn {
+    background-color: #dc3545; /* Red color for 'Delete' button */
+}
+
+.post-item .delete-post-btn:hover {
+    background-color: #c82333;
+}
+
+
+/* 글 상세보기 섹션 스타일 */
+.post-detail {
+    background-color: #e9ecef; /* Light gray background */
+}
+
+#detail-view-container h3 {
+    color: #A50034;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+}
+
+#detail-view-container p {
+    line-height: 1.6;
+    min-height: 80px;
+}
+
+#close-detail {
+    background-color: #343a40; /* Dark gray for close button */
+    margin-top: 10px;
+}
+
+#close-detail:hover {
+    background-color: #23272b;
+}
+
+#no-post-selected {
+    color: #6c757d;
+    text-align: center;
+    padding: 20px 0;
+}
